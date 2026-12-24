@@ -2,12 +2,12 @@
 
 ## 3D models
 
-Waystead mixes three free low-poly packs. All three are released under Creative Commons Zero (CC0 1.0,
+Promendra mixes three free low-poly packs. All three are released under Creative Commons Zero (CC0 1.0,
 http://creativecommons.org/publicdomain/zero/1.0/), so they can be used, changed and shipped, including
 commercially, without permission or attribution. We credit the authors anyway, with thanks.
 
-`scripts/convert-models.py` bakes the pieces Waystead uses into `public/models/ws/` as single meshes,
-recoloured into Waystead's own soft matte palette so the three packs read as one style. The prefix on each
+`scripts/convert-models.py` bakes the pieces Promendra uses into `public/models/ws/` as single meshes,
+recoloured into Promendra's own soft matte palette so the three packs read as one style. The prefix on each
 file says which pack it came from. Each pack's license file is copied into `licenses/`.
 
 **KayKit: Medieval Hexagon Pack (1.0)** by Kay Lousberg, www.kaylousberg.com (prefix `kk_`)
@@ -30,7 +30,7 @@ Source: the pack as mirrored in https://github.com/bstrauss23/quaternius-models 
 Used: two medium rocks, a round pebble, common bushes (plain and flowering) and a flower group.
 License: `licenses/Quaternius-Stylized-Nature-LICENSE.txt` (CC0 1.0 Universal).
 
-Everything else (game rules, terrain, layout, interface, palette and Waystead's own fallback models) is original.
+Everything else (game rules, terrain, layout, interface, palette and Promendra's own fallback models) is original.
 
 ## Fonts
 
