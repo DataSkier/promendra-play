@@ -3,47 +3,27 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
-  <meta name="theme-color" content="#6FC6CF" />
+  <meta name="theme-color" content="#2C9EAD" />
   <title>Promendra</title>
-  <script type="module" crossorigin src="./assets/index-CepIyKP8.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Ch9XnMhh.css">
+  <script type="module" crossorigin src="./assets/index-DxWRFyoi.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BKDs4FFU.css">
 </head>
 <body>
-  <!-- Loading screen (Dec 24): drawn before any script runs, faded out on the valley's first frame -->
+  <!-- Loading screen (Dec 25, his pick "The island"): a real render of the island, morning from
+       6 AM to 6 PM and dusk from 6 PM to 6 AM. Drawn before any script runs, faded out on the
+       valley's first frame. The pictures are public/loader/island-day.jpg and island-dusk.jpg. -->
   <div id="loader" aria-label="Loading Promendra" role="status">
-    <style>#loader{z-index:50;color:#fff;background:linear-gradient(#6fc6cf 0%,#a9deda 46%,#cdede4 58%,#4fb3c8 59%,#2f8fb0 100%);flex-direction:column;justify-content:center;align-items:center;gap:18px;font-family:Fredoka,Nunito,system-ui,sans-serif;transition:opacity .5s;display:flex;position:fixed;inset:0}#loader.dusk{background:linear-gradient(#2f3a78 0%,#6c5d97 44%,#c98fb0 58%,#2b4c82 59%,#16284f 100%)}#loader.done{opacity:0;pointer-events:none}#loader svg{filter:drop-shadow(0 14px 18px #143c5040);width:min(62vw,300px);height:auto;overflow:visible}#loader .isle{transform-origin:50% 60%;animation:4.5s ease-in-out infinite ld-bob}#loader .cloud{animation:9s ease-in-out infinite alternate ld-drift}#loader .cloud.b{animation-duration:12s;animation-delay:-4s}#loader .flag{transform-origin:0;transform-box:fill-box;animation:1.4s ease-in-out infinite ld-flag}#loader .bird{animation:14s linear infinite ld-bird}#loader .win{fill:#ffe3a6}#loader.dusk .win{fill:#ffb866;filter:drop-shadow(0 0 4px #ffb866)}#loader h1{letter-spacing:.01em;text-shadow:0 2px 10px #1e465a4d;margin:0;font-size:44px;font-weight:600}#loader .bar{background:#ffffff59;border-radius:4px;width:min(56vw,240px);height:8px;overflow:hidden}#loader .bar i{background:#fff;border-radius:4px;width:6%;height:100%;transition:width .3s;display:block}#loader p{opacity:.92;text-align:center;min-height:20px;margin:0;padding:0 24px;font-family:Nunito,system-ui,sans-serif;font-size:14px;font-weight:700}@keyframes ld-bob{0%,to{transform:translateY(0)}50%{transform:translateY(-7px)}}@keyframes ld-drift{0%{transform:translate(-14px)}to{transform:translate(14px)}}@keyframes ld-flag{0%,to{transform:skewY(0)scaleX(1)}50%{transform:skewY(-8deg)scaleX(.86)}}@keyframes ld-bird{0%{transform:translate(-60px)}to{transform:translate(380px,-24px)}}</style>
-    <svg viewBox="0 0 320 220" aria-hidden="true">
-      <g class="cloud"><path d="M42 58 l14 -12 l20 4 l12 -10 l22 8 l6 14 z" fill="#fff" opacity=".85"/></g>
-      <g class="cloud b"><path d="M220 38 l12 -10 l18 3 l10 -8 l18 7 l4 12 z" fill="#fff" opacity=".7"/></g>
-      <g class="bird"><path d="M0 70 l9 -4 l4 3 l4 -3 l9 4 l-9 -1 l-4 2 l-4 -2 z" fill="#F4F1EA" opacity=".9"/></g>
-      <g class="isle">
-        <!-- cliff underside -->
-        <path d="M58 132 L262 132 L238 162 L196 190 L150 200 L110 184 L78 160 Z" fill="#9C6B47"/>
-        <path d="M58 132 L110 184 L78 160 Z" fill="#7E5236"/>
-        <path d="M150 200 L196 190 L238 162 L262 132 L200 150 Z" fill="#B07D55"/>
-        <!-- sand rim and grassy top, faceted -->
-        <path d="M50 128 L96 96 L168 86 L236 98 L272 126 L238 140 L160 146 L84 142 Z" fill="#F0D9A6"/>
-        <path d="M62 124 L100 100 L166 92 L230 103 L258 124 L226 134 L160 138 L90 134 Z" fill="#7CC36A"/>
-        <path d="M100 100 L166 92 L150 118 Z" fill="#8FD17A"/><path d="M166 92 L230 103 L200 120 Z" fill="#6DB45E"/>
-        <path d="M62 124 L100 100 L150 118 L90 134 Z" fill="#74BB63"/>
-        <!-- trees -->
-        <path d="M96 116 l10 -26 l10 26 z" fill="#3F8F5B"/><path d="M110 120 l8 -20 l8 20 z" fill="#4FA066"/>
-        <path d="M222 118 l9 -24 l9 24 z" fill="#3F8F5B"/>
-        <!-- cottage -->
-        <path d="M150 122 v-18 h30 v18 z" fill="#F3E6D0"/><path d="M146 106 l19 -16 l19 16 z" fill="#D9694F"/>
-        <path d="M165 90 l19 16 h-6 l-13 -11 z" fill="#B95440"/>
-        <rect class="win" x="156" y="109" width="7" height="7" rx="1"/><rect x="168" y="110" width="7" height="12" fill="#8A5A3C"/>
-        <!-- flag -->
-        <rect x="196" y="86" width="2" height="34" fill="#6B4A33"/><path class="flag" d="M198 87 h16 l-4 5 l4 5 h-16 z" fill="#EF7B5E"/>
-      </g>
-    </svg>
-    <h1>Promendra</h1>
-    <div class="bar"><i id="loadbar"></i></div>
-    <p id="loadtip">Walking earns Setts. Setts build the valley.</p>
+    <style>#loader{z-index:50;color:#fff;background:#2c9ead;font-family:Fredoka,Nunito,system-ui,sans-serif;transition:opacity .5s;position:fixed;inset:0;overflow:hidden}#loader.dusk{background:#14306a}#loader.done{opacity:0;pointer-events:none}#loader img{object-fit:cover;object-position:50% 55%;width:100%;height:100%;position:absolute;inset:0}#loader .head{left:0;right:0;top:max(11vh, calc(env(safe-area-inset-top) + 40px));flex-direction:column;align-items:center;gap:6px;display:flex;position:absolute}#loader h1{letter-spacing:.01em;text-shadow:0 2px 14px #00283c59;margin:0;font-size:54px;font-weight:600}#loader.dusk h1{color:#fff4e2}#loader .sub{color:#f2fbf9;text-shadow:0 1px 8px #00283c66;margin:0;font-family:Nunito,system-ui,sans-serif;font-size:15px;font-weight:700}#loader.dusk .sub{color:#e7e3fa}#loader .panel{left:50%;bottom:max(8.5vh, calc(env(safe-area-inset-bottom) + 32px));box-sizing:border-box;background:#0e3e4a9e;border-radius:18px;flex-direction:column;align-items:center;gap:10px;width:min(286px,80vw);padding:14px 18px 16px;display:flex;position:absolute;transform:translate(-50%)}#loader.dusk .panel{background:#0a1434a8}#loader .bar{background:#ffffff47;border-radius:3px;width:100%;height:6px;overflow:hidden}#loader.dusk .bar{background:#ffffff38}#loader .bar i{background:#ffe0a8;border-radius:3px;width:6%;height:100%;transition:width .3s;display:block}#loader.dusk .bar i{background:#ffb866}#loader .panel p{text-align:center;min-height:38px;margin:0;font-family:Nunito,system-ui,sans-serif;font-size:14px;font-weight:700;line-height:1.35}</style>
+    <img id="loadimg" alt="" />
+    <div class="head"><h1>Promendra</h1><p class="sub">Walk together. Build an island.</p></div>
+    <div class="panel"><div class="bar"><i id="loadbar"></i></div><p id="loadtip">Walking earns Setts. Setts build the valley.</p></div>
     <script>
       (function () {
         var h = new Date().getHours(), q = location.search;
-        if (/look=night/.test(q) || (!/look=day/.test(q) && (h >= 19 || h < 6))) document.getElementById('loader').className = 'dusk';
+        var dusk = /look=night/.test(q) || (!/look=day/.test(q) && (h >= 18 || h < 6));
+        var root = document.getElementById('loader');
+        if (dusk) root.className = 'dusk';
+        document.getElementById('loadimg').src = './loader/island-' + (dusk ? 'dusk' : 'day') + '.jpg';
         var tips = ['Walking earns Setts. Setts build the valley.', 'Every building scores off its neighbours.', 'Hunt for the spot with the most points.', 'Fill the valley together, then walk on to the next.'];
         var i = 0, el = document.getElementById('loadtip');
         window.__loaderTips = setInterval(function () { i = (i + 1) % tips.length; el.textContent = tips[i]; }, 2600);
